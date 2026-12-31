@@ -1,0 +1,15 @@
+{
+  "name": "MEQ Kitchen 360",
+  "short_name": "Kitchen 360",
+  "description": "Cuisine, menus, stock, courses, radios et vie de famille.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#134a3c",
+  "theme_color": "#134a3c",
+  "icons": [
+    {"src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
